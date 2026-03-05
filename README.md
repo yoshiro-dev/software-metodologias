@@ -45,4 +45,4 @@ Este proyecto está bajo la licencia [MIT](LICENSE).
 
 ---
 
-*Desarrollado por [yrian](https://github.com/yrian)*
+*Desarrollado por [YoshiZero12](https://github.com/YoshiZero12)*
