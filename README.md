@@ -1,48 +1,34 @@
-# 📐 software-metodologias
+<div align="center">
 
-Repositorio dedicado al estudio, análisis y aplicación de **metodologías de desarrollo de software**.
+<img src="assets/captura.png" alt="Inicio de Bedrock Digital, con los tres parciales del curso" width="100%" />
 
-## 📋 Descripción
+</div>
 
-Este proyecto reúne recursos, ejemplos y documentación sobre las principales metodologías utilizadas en el desarrollo de software moderno, incluyendo metodologías ágiles, tradicionales e híbridas.
+# software-metodologias
 
-## 🗂️ Contenido
+Sitio académico **Bedrock Digital**: guía de Arquitectura de Software, normas de TI, metodologías y temas del curso, organizada por parciales.
 
+## Contenido
+
+| Página | Tema |
+| --- | --- |
+| [index.htm](index.htm) | Inicio y acceso a los tres parciales |
+| [parcial1.htm](parcial1.htm) | Centro de datos, normas TI, metodologías ágiles, certificaciones y tipos de proyecto |
+| [parcial2.htm](parcial2.htm) | PMBOK, CANVAS, metodología de la investigación, arquitecto TI y metodologías de software |
+| [parcial3.htm](parcial3.htm) | Temas del tercer parcial |
+
+Los módulos del primer parcial están en `1parcial/` y los del segundo en `2parcial/`.
+
+## Cómo abrirlo
+
+Abre `index.htm` en el navegador, o sirve la carpeta:
+
+```bat
+py -m http.server 8000
 ```
-software-metodologias/
-├── README.md
-├── agiles/          # Scrum, Kanban, XP, SAFe...
-├── tradicionales/   # Cascada, RUP, CMMI...
-├── hibridas/        # Metodologías mixtas
-└── recursos/        # Lecturas, referencias, plantillas
-```
 
-## 🚀 Metodologías cubiertas
-
-### Ágiles
-- **Scrum** – marcos de trabajo iterativos e incrementales
-- **Kanban** – flujo de trabajo visual
-- **Extreme Programming (XP)** – prácticas técnicas de ingeniería
-
-### Tradicionales
-- **Cascada (Waterfall)** – desarrollo secuencial por fases
-- **RUP** – Rational Unified Process
-
-### Híbridas
-- Combinaciones y adaptaciones según contexto del proyecto
-
-## 🛠️ Tecnologías y herramientas
-
-> *(Actualizar según las herramientas utilizadas en el proyecto)*
-
-## 🤝 Contribuciones
-
-Las contribuciones son bienvenidas. Por favor, abre un *issue* o un *pull request* con tus sugerencias o mejoras.
-
-## 📄 Licencia
-
-Este proyecto está bajo la licencia [MIT](LICENSE).
+Luego entra a `http://localhost:8000/index.htm`.
 
 ---
 
-*Desarrollado por [YoshiZero12](https://github.com/YoshiZero12)*
+Desarrollado por [YoshiZero12](https://github.com/YoshiZero12)
